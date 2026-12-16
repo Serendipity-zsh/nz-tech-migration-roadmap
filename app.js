@@ -60,10 +60,18 @@
     return '<table class="data-table ' + className + '"><thead><tr>' + data.headers.map(h => '<th scope="col">' + escape(h) + '</th>').join("") + '</tr></thead><tbody>' + data.rows.map(row => '<tr>' + row.map((cell, i) => i === 0 ? '<th scope="row">' + escape(cell) + '</th>' : '<td data-label="' + escape(data.headers[i]) + '">' + escape(cell) + '</td>').join("") + '</tr>').join("") + '</tbody></table>';
   }
 
+  function routeLinks(links = []) {
+    if (!links.length) return "";
+    return '<div class="source-links">' + links.map(link => link.href.startsWith("#")
+      ? '<a class="text-link" href="' + escape(link.href) + '">' + escape(link.label) + icon("arrow") + '</a>'
+      : external(link.href, link.label)
+    ).join("") + '</div>';
+  }
+
   function section(item) {
     const copy = (item.paragraphs || []).map(p => '<p>' + escape(p) + '</p>').join("");
     const bullets = item.bullets ? '<ul>' + item.bullets.map(b => '<li>' + escape(b) + '</li>').join("") + '</ul>' : "";
-    return '<section class="content-section"><h2>' + escape(item.title) + '</h2>' + (item.table ? table(item.table) : "") + '<div class="prose">' + copy + bullets + '</div>' + sourceLinks(item.sources) + (item.editorial ? '<p class="source-review">求职与生活准备建议 · 按个人情况调整</p>' : "") + '</section>';
+    return '<section class="content-section"><h2>' + escape(item.title) + '</h2>' + (item.table ? table(item.table) : "") + '<div class="prose">' + copy + bullets + '</div>' + routeLinks(item.links) + sourceLinks(item.sources) + (item.editorial ? '<p class="source-review">求职与生活准备建议 · 按个人情况调整</p>' : "") + '</section>';
   }
 
   function renderOverview() {
@@ -79,7 +87,12 @@
     html += '<nav class="guide-tabs" aria-label="' + c.name + '指南主题">' + Object.entries(c.tabs).map(([id, item]) => '<a href="#' + country + "/" + id + '"' + (tab === id ? ' aria-current="page"' : "") + '>' + escape(item.label) + '</a>').join("") + '</nav>';
     html += '<div class="guide-panel"><div class="rule-note"><strong>' + escape(t.label) + '</strong><p>' + escape(t.intro) + '</p></div>';
     if (t.routes) {
-      html += '<section class="content-section"><h2>选择适用的路线</h2><div class="route-cards">' + t.routes.map((route, i) => '<details class="route-card"' + (i === 0 ? " open" : "") + '><summary><strong>' + escape(route.title) + '</strong><small>' + escape(route.sub) + '</small>' + icon("close") + '</summary><div class="route-body"><ul>' + route.bullets.map(b => '<li>' + escape(b) + '</li>').join("") + '</ul>' + sourceLinks(route.sources) + '</div></details>').join("") + '</div></section>';
+      const cards = t.routes.map((route, i) => {
+        const bullets = route.bullets.map(bullet => '<li>' + escape(bullet) + '</li>').join("");
+        const links = routeLinks(route.links);
+        return '<details class="route-card"' + (i === 0 ? " open" : "") + '><summary><strong>' + escape(route.title) + '</strong><small>' + escape(route.sub) + '</small>' + icon("close") + '</summary><div class="route-body"><ul>' + bullets + '</ul>' + links + sourceLinks(route.sources) + '</div></details>';
+      }).join("");
+      html += '<section class="content-section"><h2>四条路线</h2><div class="route-cards">' + cards + '</div></section>';
     }
     html += (t.sections || []).map(section).join("");
     if (t.calculator) {
