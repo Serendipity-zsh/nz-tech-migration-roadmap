@@ -1,8 +1,28 @@
 /* Public source registry and editorial content. No visitor profile is transmitted. */
 window.SOUTHBOUND = {
-  reviewed: "2026-10-22",
+  reviewed: "2026-12-16",
+  employerReviewed: "2026-10-22",
+  nzSoftwareHourly: 72.80,
   sources: {
-    "nz-green": { title: "Green List 现行附录", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/opsmanual/77204.htm", note: "职业代码、资格及具体工资门槛；使用现行附录，避免引用归档版本。" },
+    "nz-vac-fees": { title: "2027 年签证中心服务费调整", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/vac-service-fee-increases-in-january-2027/", note: "2027-01-01 起中国等地部分 VAC 服务费调整，按递交地点查费用。" },
+    "nz-dependent-status": { title: "居民申请中的子女在境身份", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/changes-for-resident-visa-applications-if-dependent-children-are-unlawfully-in-new-zealand/", note: "2026-11-12 起，适用申请中的在境子女须持合法身份。" },
+    "nz-investor-update": { title: "Active Investor Plus 12 月投资规则", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect-on-7-december/", note: "2026-12-07 生效，Growth 类新增获批基金持有的 Build to Rent 投资。" },
+    "nz-green-2027": { title: "2027 年 Green List 职业调整", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/", note: "2027-03-08 生效。包括 Tier 2 移除、特殊教育教师升 Tier 1 和过渡安排。" },
+    "nz-smc-wage": { title: "SMC 工资门槛与计时", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/pay-rates-for-the-skilled-migrant-category-resident-visa/", note: "三条路径的工资表、工资门槛锁定及合格工作期间。" },
+    "nz-smc-priority": { title: "SMC 审理优先级调整", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/", note: "2026-11-30 起调整 SMC 分配顺序，继续优先处理 Tier 1 岗位。" },
+    "nz-aewv-english": { title: "AEWV 英语扩至技能 3 级", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/english-language-requirements-extended-to-aewv-skill-level-3-roles/", note: "2026-06-01 生效。ANZSCO 或 NOL 3 级也适用最低英语条件，另有豁免。" },
+    "nz-parent-draw": { title: "2026 年 11 月父母居民选取结果", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/about-us/news-centre/parent-category-november-2026-draw/", note: "首轮混合选取的队列与抽签结果，下次预计 2027 年 2 月。" },
+    "nz-graduate-update": { title: "毕业工签新规与申请入口", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-36.pdf", note: "Level 7 Graduate Diploma 扩展及短期毕业工签自 2026-11-23 生效。" },
+    "nz-short-graduate": { title: "Short-Term Graduate Work Visa", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/", note: "适用于符合条件且不具备 PSWV 资格的国际毕业生，提供六个月开放工签。" },
+    "nz-domestic": { title: "本地学生身份定义", owner: "Ministry of Education", kind: "official", country: "nz", url: "https://www.education.govt.nz/our-work/legislation/international-student-legislation/definition-domestic-student-new-zealand", note: "Resident Visa 属于 residence class visa，可作为本地生身份依据。" },
+    "nz-studylink": { title: "学生贷款与生活津贴", owner: "StudyLink", kind: "official", country: "nz", url: "https://studylink.govt.nz/starting-study/whats-available/coming-to-nz-to-study.html", note: "通常须在新西兰居住且有无限期居留资格各至少三年，另审课程或津贴条件。" },
+    "nz-health": { title: "公共医疗资格", owner: "Ministry of Health", kind: "official", country: "nz", url: "https://www.health.govt.nz/regulation-legislation/eligibility-for-publicly-funded-health-services", note: "2026-12-01 新规已生效，Resident Visa 和 PRV 持有人继续有资格。" },
+    "au-points-reform": { title: "189 / 190 / 491 新打分制与过渡", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470", note: "2026-12-15 公告。2027-04-02 可更新 EOI，2027-07-01 起新分表适用。" },
+    "au-points-law": { title: "技术移民打分改革法规 F2026L01742", owner: "Federal Register", kind: "official", country: "au", url: "https://www.legislation.gov.au/F2026L01742/latest/text", note: "区分 2026-12-16 程序修改和 2027-07-01 新 Schedule 6D。" },
+    "au-skillselect": { title: "通过 ImmiAccount 使用 SkillSelect", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/work-in-australia/Pages/skillselect/accessing-skillSelect.aspx", note: "已提交 EOI 仍有效并可导入，未提交草稿须重建。" },
+    "au-processing-priority": { title: "技术签证审理优先级", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/skilled-visa", note: "2026-09-19 起 MD 121 和 122 分别适用于指定临时及永久或过渡技术签证。" },
+    "au-parent-queue": { title: "父母签证队列与等待估算", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/parent-visas", note: "按类别查看放行日期与新申请估算，排队进展会变化。" },
+    "nz-green": { title: "Green List 现行附录", owner: "INZ", kind: "official", country: "nz", url: "https://opmanual.immigration.govt.nz/content/en/77204.html", note: "职业代码、资格及具体工资门槛；使用现行附录，避免引用归档版本。" },
     "nz-str": { title: "Straight to Residence", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/visas/straight-to-residence-visa/", note: "Tier 1 居民签证的年龄、工作邀请、家庭与申请条件。" },
     "nz-aewv": { title: "Accredited Employer Work Visa", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/", note: "认证雇主、Job Check、工时与个人技能条件。" },
     "nz-smc": { title: "SMC 技术移民现行规则", owner: "INZ", kind: "official", country: "nz", url: "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/", note: "2026 年改革后的六分制、工作经验与技工技术员路径。" },
@@ -26,7 +46,7 @@ window.SOUTHBOUND = {
     "au-482": { title: "Skills in Demand 482", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482", note: "Core Skills、Specialist Skills 等类别的工签要求。" },
     "au-186de": { title: "186 Direct Entry", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/direct-entry-stream", note: "直接雇主提名永居的年龄、英语、技能与经验条件。" },
     "au-186trt": { title: "186 Temporary Residence Transition", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/temporary-residence-transition-stream", note: "临时工签转雇主提名永居的合格工作经验条件。" },
-    "au-income": { title: "收入门槛与市场工资", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements", note: "提名日期适用的收入门槛及 Annual Market Salary Rate。" },
+    "au-income": { title: "收入门槛与市场工资", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-skill-shortage-482/salary-requirements", note: "提名日期适用的收入门槛及 Annual Market Salary Rate。" },
     "au-english": { title: "Competent English", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english", note: "IELTS 与 2025-08-07 起适用的 PTE 分项要求。" },
     "au-482english": { title: "482 英语考试要求", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english", note: "SID482 的具体考试分数、时效与豁免要求。" },
     "au-sbs": { title: "Standard Business Sponsor", owner: "Home Affairs", kind: "official", country: "au", url: "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/becoming-a-sponsor/standard-business-sponsor", note: "雇主担保资格及期限。认证担保人属于 SBS 的增强资格。" },
@@ -45,18 +65,20 @@ window.SOUTHBOUND = {
   countries: {
     nz: {
       name: "新西兰", english: "New Zealand", lead: "先找到认证雇主与合适职位，再判断直接居民、工作签证或技术移民路径。",
-      notice: "2026 年 SMC 和父母居民类别已有新规则。这里区分当前生效条件与未来安排；职位匹配要看实际职责与合同。",
+      notice: "软件工程师仍在 Green List Tier 1。低于直居工资线的 offer 可再核对 AEWV 和 SMC。",
       tabs: {
         routes: { label: "签证路线", intro: "居民身份与工作签证是不同申请。Green List Tier 1 符合条件时，可以从境外申请居民签证。",
           routes: [
-            { title: "Straight to Residence", sub: "Green List Tier 1 · 可凭合规 offer 申请居民签证", bullets: ["申请时 55 岁及以下，受雇于认证雇主或持其 Tier 1 工作邀请，并满足健康、品格及英语条件。", "一般雇员每周保证至少 30 小时；长期职位，或从申请日起至少 12 个月的定期合同。职责、工资和职业条目须全部匹配。", "Software Engineer / Developer Programmer 等 ICT 组普通雇员：至少 NZD 70/小时。40 小时/周约为 NZD 145,600/年。", "该 ICT 组服务承包人通常至少 NZD 87.50/小时，另需 10 年相关经验；不能把雇员标准直接套用给承包合同。"], sources: ["nz-str", "nz-green"] },
-            { title: "Accredited Employer Work Visa", sub: "AEWV · 先取得工作权利", bullets: ["需真实工作邀请、认证雇主和已批准的 Job Check，每周保证至少 30 小时。", "一般技能底线为 2 年相关经验，或 NZQCF Level 4 及以上资格；本科及以上学历可不限专业，但仍须符合岗位要求。", "AEWV 已取消统一中位工资门槛，仍须满足市场工资与最低工资；这与 Green List 居民工资线是两套要求。", "软件工程等 ANZSCO 1–3 级工作，AEWV 本身通常无统一英语考试要求；后续居民申请另审英语。"], sources: ["nz-aewv"] },
-            { title: "Skilled Migrant Category", sub: "SMC · 2026 年改革后的三类路径", bullets: ["现行有六分制 Points-based、Skilled Work Experience、Trades and Technician 三类路径；仍需认证雇主技术工作/offer、年龄及英语等条件。", "六分制按学历、收入或职业注册择一计分，再按需要加新西兰技术工作分，不能把学历分与收入分相加。", "获认可海外本科现为 4 分；合格的新西兰技术工作 1.5 年可得 2 分。这是规则组合示例，学历认可和工作工资需另审。", "Skilled Work Experience 路径：至少 5 年直接相关经验，其中含至少 2 年新西兰技术工作；适用职业和工资要求需逐项核对。", "官方拟于 2027 年推出的特定 AEWV 延长安排，尚不能当作当前已开放的签证。"], sources: ["nz-smc"] },
+            { title: "Straight to Residence", sub: "Green List Tier 1 · 可凭合规 offer 申请居民签证", bullets: ["申请时 55 岁及以下，受雇于认证雇主或持其 Tier 1 工作邀请，并满足健康、品格及英语条件。", "一般雇员每周保证至少 30 小时；长期职位，或从申请日起至少 12 个月的定期合同。职责、工资和职业条目须全部匹配。", "Software Engineer / Developer Programmer 等 ICT 组普通雇员：至少 NZD 72.80/小时。40 小时/周为 NZD 151,424/年。", "该软件职业组如使用服务承包合同，须至少 NZD 109.20/小时及 10 年相关经验，并符合 STR 的合同期限条件。"], sources: ["nz-str", "nz-green"] },
+            { title: "Accredited Employer Work Visa", sub: "AEWV · 先取得工作权利", bullets: ["需真实工作邀请、认证雇主和已批准的 Job Check，每周保证至少 30 小时。", "一般技能底线为 2 年相关经验，或 NZQCF Level 4 及以上资格；本科及以上学历可不限专业，但仍须符合岗位要求。", "AEWV 已取消统一中位工资门槛，仍须满足市场工资与最低工资；这与 Green List 居民工资线是两套要求。", "自 2026-06-01 起，ANZSCO 或 NOL 技能等级 3–5 通常须证明英语能力，另有豁免。匹配 Software Engineer 261313 等 1–2 级岗位时，一般无需为 AEWV 提交英语证明。"], sources: ["nz-aewv", "nz-aewv-english"] },
+            { title: "Skilled Migrant Category", sub: "SMC · 2026 年改革后的三类路径", bullets: ["现行有六分制 Points-based、Skilled Work Experience、Trades and Technician 三类路径；仍需认证雇主技术工作/offer、年龄及英语等条件。", "六分制按学历、收入或职业注册择一计分，再按需要加新西兰技术工作分，不能把学历分与收入分相加。", "获认可海外本科可计 4 分，另加 1.5 年合格新西兰技术工作得 2 分。获认可的 Level 9 海外硕士加本科学历可计 5 分，另加 1 年合格新西兰技术工作得 1 分。", "Skilled Work Experience 路径：至少 5 年直接相关经验，其中含至少 2 年新西兰技术工作；另核对职业红黄名单。按目前基准，此路径通常至少 NZD 38.50/小时，黄名单岗位至少 NZD 42.00/小时，并有额外经验条件。", "官方拟于 2027 年推出的特定 AEWV 延长安排仍待正式开放。"], sources: ["nz-smc", "nz-smc-wage"] },
             { title: "Resident Visa → Permanent Resident Visa", sub: "技术居民常见的两年后续阶段", bullets: ["Resident Visa 已允许在境内无限期居住、工作和学习；出入境取决于签证旅行条件。", "技术居民通常连续持居民签证至少两年、履行条件，再证明对新西兰的承诺。", "常见方式：申请前紧接的两个 12 个月期间，分别以居民身份在境内至少 184 天；另有其他承诺证明方式。", "两年届满须另行申请 PRV。父母居民及投资等类别可能有不同后续条件。"], sources: ["nz-pr"] }
           ],
           sections: [
-            { title: "软件及 ICT Tier 1 工资参考", table: { headers: ["岗位", "雇员时薪", "40 小时/周年薪"], rows: [["Software Engineer、Developer Programmer 及同组 ICT 职业", "NZD 70.00", "NZD 145,600"], ["Chief Information Officer", "NZD 72.80", "NZD 151,424"], ["Multimedia Specialist", "NZD 57.75", "NZD 120,120"]] }, paragraphs: ["工资按合同保证工时折算，不靠奖金、股权或包内总额补足。具体资格与职业范围以现行附录为准。"], sources: ["nz-green"] },
-            { title: "Tier 2 与软件岗位", paragraphs: ["Work to Residence 是 Green List Tier 2 的工作转居民路径，通常需要合格的新西兰工作经验。软件工程师是否适用应按具体职业条目判断；“在新西兰工作两年”当作所有 IT 岗位的统一要求。"], sources: ["nz-wtr", "nz-green"] }
+            { title: "软件及 ICT Tier 1 工资参考", table: { headers: ["岗位", "雇员时薪", "40 小时/周年薪"], rows: [["Software Engineer、Developer Programmer、Chief Information Officer 等", "NZD 72.80", "NZD 151,424"], ["Database Administrator、Systems Administrator", "NZD 70.00", "NZD 145,600"], ["Multimedia Specialist", "NZD 57.75", "NZD 120,120"]] }, paragraphs: ["工资按合同保证工时折算，不靠奖金、股权或包内总额补足。具体资格与职业范围以现行附录为准。"], sources: ["nz-green"] },
+            { title: "2026-11-30 起 · SMC 审理顺序", paragraphs: ["Tier 1 职业继续优先。原先单凭学历、职业注册或收入拿满 6 分的优先规则取消，INZ 也会分组处理同职业等相似申请。变化涉及分配顺序，SMC 的申请资格仍按对应路径判断。"], sources: ["nz-smc-priority"] },
+            { title: "2027-03-08 生效 · Green List 职业调整", paragraphs: ["17 个职业移出 Tier 2，包括电信技术员和若干技工，另有 4 类特殊教育教师升至 Tier 1，职业顾问退出 Tier 1。Software Engineer 和 Developer Programmer 仍在 Tier 1。", "Tier 2 通常需 24 个月合格工作。已在生效日前开始累积合格经验的人可按过渡条件继续累计。移出职业的新申请人可另行核对 AEWV 与 SMC。"], sources: ["nz-green-2027", "nz-wtr", "nz-green"] },
+            { title: "其他已公布的调整", paragraphs: ["2026-12-07 起，Active Investor Plus 的 Growth 类可通过获批基金投资符合条件的 Build to Rent 项目，并调整基金及直接投资审核要求。Parent Retirement 仍按自己的规则办理。", "2027-01-01 起，中国等地部分签证申请中心的服务费调整。使用签证中心时，按所在地查询收费。"], sources: ["nz-investor-update", "nz-vac-fees"] }
           ], calculator: true
         },
         jobs: { label: "求职准备", intro: "公司愿意招聘境外人才，是第一道筛选。职业名称、雇主资质、实际职责和工资需要一起看。",
@@ -69,16 +91,17 @@ window.SOUTHBOUND = {
         },
         english: { label: "英语要求", intro: "移民最低线、学校录取线和技术面试能力，要分别准备。",
           sections: [
-            { title: "常见考试底线", table: { headers: ["用途", "IELTS", "PTE Academic"], rows: [["技术居民主申请人", "总分至少 6.5", "总分至少 58"], ["AEWV · 软件工程等 ANZSCO 1–3", "通常无统一考试底线", "以具体工签条件为准"]] }, paragraphs: ["技术居民成绩一般须在申请时两年以内，使用认可的考点考试。指定国籍或教育经历可能提供替代证明；主申请人不能靠购买英语课程替代达标。"], sources: ["nz-english", "nz-aewv"] },
+            { title: "常见考试底线", table: { headers: ["用途", "IELTS", "PTE Academic"], rows: [["技术居民主申请人", "总分至少 6.5", "总分至少 58"], ["AEWV · 技能等级 1–2（如 Software Engineer）", "通常无需证明", "通常无需证明"], ["AEWV · 技能等级 3–5", "总分至少 4.0（可有豁免）", "总分至少 29（可有豁免）"]] }, paragraphs: ["技术居民成绩一般须在申请时两年以内，使用认可的考点考试。指定国籍或教育经历可能提供替代证明；主申请人不能靠购买英语课程替代达标。"], sources: ["nz-english", "nz-aewv", "nz-aewv-english"] },
             { title: "面试真正会用到的英语", bullets: ["用 90 秒讲清楚项目：问题、你的决策、结果和复盘。", "系统设计能主动澄清需求、说明取舍、画清数据流，并回应追问。", "练习故障、分歧、跨团队协作等行为题；口音不必完美，信息要准确。", "考试目标可以设得高于最低线，但 IELTS 与 PTE 的分数不要当作跨国家通用换算。"], editorial: true },
-            { title: "伴侣与子女", paragraphs: ["技术居民附申的伴侣及年满 16 岁的受抚养子女另有英语要求；在允许的情况下，可预购英语课程。请查附申类别对应规则，勿套用主申请人的分数。"], sources: ["nz-english"] }
+            { title: "伴侣与子女", paragraphs: ["技术居民附申的伴侣及年满 16 岁的受抚养子女另有英语要求；在允许的情况下，可预购英语课程。采用考试证明时，常见标准为 IELTS 总分 5.0 或 PTE Academic 总分 36。"], sources: ["nz-english"] }
           ]
         },
         family: { label: "伴侣与父母", intro: "先区分伴侣附申、父母独立申请和养老资格。婚姻证书只是关系证据的一部分。",
           sections: [
-            { title: "未婚伴侣可以一起规划", bullets: ["认可婚姻、civil union 和符合条件的事实伴侣关系；重点是共同生活及真实稳定关系。", "居民申请中的伴侣通常须证明至少 12 个月共同生活；临时伴侣签证不适用同一个统一时长门槛。", "保存连续租约、住址账单、共同财务安排、旅行记录和关系时间线。单有结婚证通常不足以代替共同生活证据。"], sources: ["nz-relationship", "nz-str"] },
+            { title: "未婚伴侣可以一起规划", bullets: ["认可婚姻、civil union 和符合条件的事实伴侣关系；重点是共同生活及真实稳定关系。", "STR 拟随行获批 RV 的伴侣通常须证明至少 12 个月共同生活。若关系真实稳定但不足 12 个月，INZ 可视情况先处理主申请人、延后伴侣决定。临时伴侣签证按对应类别的共同生活规则办理。", "保存连续租约、住址账单、共同财务安排、旅行记录和关系时间线。单有结婚证通常不足以代替共同生活证据。"], sources: ["nz-relationship", "nz-str"] },
             { title: "随行签证与工作权利", paragraphs: ["STR/SMC 可包含符合条件的伴侣及 24 岁及以下受抚养子女。AEWV 家属通常分别申请；伴侣能否获工签，取决于主申请人的岗位、工资与签证条件。软件工程等 ANZSCO 1–3 的常见支持工资线为 NZD 28/小时，仍须核对完整条件。"], sources: ["nz-str", "nz-partner"] },
-            { title: "Parent Resident Visa", bullets: ["担保成年子女通常须已为公民或居民至少 3 年，并在此前 3 年每年居住至少 184 天，满足收入及担保义务。", "2026-10-05 起采用混合 EOI 选取：约 90% 按提交日期、10% 随机抽取；首次新机制选取定于 2026-11-10。", "每年 2,500 个签证名额；被选中及获邀后才可递交居民申请。", "该类别的 PRV 通常要连续持 Parent Resident Visa 至少 10 年，不能套用技术居民常见的两年。"], sources: ["nz-parent"] },
+            { title: "在新西兰的受抚养子女", paragraphs: ["自 2026-11-12 起递交的居民申请中，即使未将子女纳入申请，如果受抚养子女在新西兰没有合法身份，父母和其他副申请人的居民签证也会受影响。INZ 会给申请人回应和处理子女身份的机会。"], sources: ["nz-dependent-status", "nz-str"] },
+            { title: "Parent Resident Visa", bullets: ["担保成年子女通常须已为公民或居民至少 3 年，并在此前 3 年每年居住至少 184 天，满足收入及担保义务。", "2026-10-05 起采用混合 EOI 选取：约 90% 按提交日期、10% 随机抽取；首轮已于 2026 年 11 月完成，按队列选出 655 份 EOI，抽签选出 59 份。下轮预计在 2027 年 2 月。", "每年 2,500 个签证名额；被选中及获邀后才可递交居民申请。", "该类别的 PRV 通常要连续持 Parent Resident Visa 至少 10 年，并满足该类别条件。"], sources: ["nz-parent", "nz-parent-draw"] },
             { title: "Parent Retirement 与长期探亲", paragraphs: ["Parent Retirement：通常需 NZD 100 万投资四年，另有 NZD 50 万安家资金及每年 NZD 6 万收入等条件，并有居住在新西兰的成年公民或居民子女。完成四年投资条件后再评估 PRV。", "Parent Boost 是最长五年的临时探亲类别，涉及资金、担保、保险和健康条件，最多可获两次；不提供自动居民路线。双方父母都需按各自家庭关系与担保资格分别规划。"], sources: ["nz-retirement", "nz-boost"] },
             { title: "父母拿居民身份后能领养老金吗？", paragraphs: ["NZ Super 通常须年满 65 岁，并满足身份、通常居住地及居住年限。20 岁以后所需居住年限按出生日期从 10 年逐步增加到 20 年，含至少 5 年在 50 岁以后；1977-07-01 及以后出生者通常需 20 年。海外养老金及协定规则还可能影响资格或金额。"], sources: ["nz-super"] }
           ]
@@ -86,13 +109,14 @@ window.SOUTHBOUND = {
         study: { label: "留学路径", intro: "先用课程与职业目标判断是否值得读，再分别核对学生签证、毕业后工签和居民路径。",
           sections: [
             { title: "学生签证与学校录取", paragraphs: ["Fee Paying Student Visa 需要合格课程录取及相应学费、生活资金等证据。学校的 IELTS/PTE 要求随课程、学位和专业变化，应以具体录取页为准；不能把技术移民英语线当作全部学校的最低线。"], sources: ["nz-student"] },
-            { title: "毕业后工签与居民路径", paragraphs: ["Post Study Work Visa 的资格取决于取得的学历、课程和在新西兰学习等条件。选课前同时核对毕业后工作权利、职业适配、雇主招聘与当时的居民政策；课程毕业本身不会自动获得居民身份。"], sources: ["nz-poststudy", "nz-smc"] }
+            { title: "居民签证与本地学费", paragraphs: ["主申请人和随行伴侣分别获批 Resident Visa 后，通常可以各自凭有效 RV 按本地生身份入读大学课程，无需等到 PRV。入学、英语与学费分类按学校和课程确认。在开课前提交居民签证证明。", "StudyLink 的学生贷款和生活津贴另有居住条件。大多数居民须在新西兰通常居住、在当地累计居住至少三年，并至少三年有无限期居留资格。"], sources: ["nz-str", "nz-domestic", "nz-studylink"] },
+            { title: "2026-11-23 起 · 两类毕业后工签", paragraphs: ["持本科（可为海外本科）并在新西兰全程全日制完成合格 Level 7 Graduate Diploma 的国际毕业生，可申请开放工作条件的 Post Study Work Visa，期限按本地就读长度核算，最长 1 年。", "不具备 PSWV 资格、且在新西兰全日制至少 24 周完成合格 Level 5–7 非学位课程的国际毕业生，可评估 6 个月 Short-Term Graduate Work Visa。须在学生签证到期后 3 个月内递交，并证明有至少 NZD 5,000 生活资金。家属可评估探亲签证。两类毕业工签均可通过增强版 Immigration Online 申请。"], sources: ["nz-poststudy", "nz-graduate-update", "nz-short-graduate"] }
           ]
         },
         arrival: { label: "落地生活", intro: "先办影响入职和生活的事项，长期租约与家庭计划可以逐步推进。",
           sections: [
             { title: "抵达前", bullets: ["确认护照、eVisa、旅行条件与首次入境截止日期。", "备份学历、工作证明、银行材料与必要翻译件。", "安排短住、机场交通、手机网络和足够周转资金。"], editorial: true },
-            { title: "最初 30 天", bullets: ["办理税号 IRD、银行账户和雇主税务信息。", "看房验房、确认租约和 bond 处理方式，保存入住照片。", "核对公共医疗资格，选择家庭医生并按需要安排保险。", "安排通勤、驾照、子女入学及伴侣住址证据。"], editorial: true }
+            { title: "最初 30 天", bullets: ["办理税号 IRD、银行账户和雇主税务信息。", "看房验房、确认租约和 bond 处理方式，保存入住照片。", "按签证核对当地公共医疗资格，选择家庭医生并按需要安排保险。", "安排通勤、驾照、子女入学及伴侣住址证据。"], editorial: true }
           ], resourceCountry: "nz"
         }
       }
@@ -106,9 +130,12 @@ window.SOUTHBOUND = {
             { title: "Skills in Demand 482", sub: "临时工作 · Core Skills / Specialist Skills 等类别", bullets: ["需获批担保雇主及具体职位 nomination；通常需至少一年相关工作经验，并满足技能、健康、品格及英语要求。", "Core Skills 核对 CSOL；Software Engineer 261313、Developer Programmer 261312 等在清单中，实际职责仍须匹配。", "Specialist Skills 依职业组与较高工资门槛等条件评估，不能理解为“IT 自动快速获批”。", "工资需符合提名日适用的收入门槛及 Annual Market Salary Rate；区分基本工资、superannuation、奖金与股权。"], sources: ["au-482", "au-csol", "au-income"] },
             { title: "186 Direct Entry", sub: "雇主提名 · 可以评估境外直接永居", bullets: ["通常申请时未满 45 岁，具备 Competent English；部分情形有年龄或技能等豁免。", "一般需相关职业在适用清单、正面技能评估及至少 3 年相关工作经验；ICT 技能评估常涉及 ACS。", "雇主须提名真实的长期全职职位，并满足提名、工资与其他条件。境外申请可行不代表雇主普遍愿意直接担保。"], sources: ["au-186de", "au-acs"] },
             { title: "482 → 186 TRT", sub: "先工作，再申请雇主提名永居", bullets: ["通常需在申请前 3 年中累计满足至少 2 年合格的受担保工作，具体持签与工作计算规则以 TRT 页面为准。", "仍要雇主愿意提名，并满足当时年龄、英语、工资和职位要求；不是工签年限一到就自动转换。", "沟通提名政策、评估节点和费用安排，把承诺与条件写清楚；换雇主或离职可能影响后续计划。"], sources: ["au-186trt"] },
-            { title: "189 / 190 / 491", sub: "打分技术移民 · 与雇主担保分开评估", bullets: ["通常需 EOI、适用职业、有效技能评估、Competent English、邀请及申请年龄等要求。", "189 是独立技术居民类别；190 需州/领地提名；491 是偏远地区临时类别，后续居民路径另有条件。", "最低 65 分仅是制度底线，不代表软件职业能获邀。州政策、职业竞争和邀请轮次会变化。"], sources: ["au-189", "au-190", "au-491"] }
+            { title: "189 / 190 / 491", sub: "打分技术移民 · 与雇主担保分开评估", bullets: ["通常需 EOI、适用职业、有效技能评估、Competent English、邀请及申请年龄等要求。", "189 是独立技术居民类别；190 需州/领地提名；491 是偏远地区临时类别，后续居民路径另有条件。", "现行分表的最低门槛为 65 分，获邀仍取决于职业、排名和轮次。现在通过 ImmiAccount 的 SkillSelect 提交或管理 EOI。"], sources: ["au-189", "au-190", "au-491", "au-skillselect"] }
           ],
-          sections: [{ title: "2026–27 年度收入门槛", table: { headers: ["类别", "最低合格年收入", "适用日期"], rows: [["482 Core / 186 · CSIT", "AUD 79,423", "2026-07-01 至 2027-06-30 新提名"], ["482 Specialist · SSIT", "AUD 146,576", "2026-07-01 至 2027-06-30 新提名"]] }, paragraphs: ["还须满足岗位市场工资 AMSR，不能只用门槛作为实际报价。法定 super、无法预先确定的奖金、股权及非现金福利不能直接当作门槛工资。"], sources: ["au-income", "au-income-law"] }, { title: "担保资格与费用", paragraphs: ["Standard Business Sponsor 通常有效五年。Accredited sponsor 是符合额外条件的 SBS，可享相关处理便利，并不是所有担保公司都必须具备的另一张证。", "2026 年法律已授权公布担保人信息；本次复核未找到可用于确认所有当前 SBS 的官方实时搜索入口。向 HR 确认法律实体、当前批准状态与职位 nomination。雇主依法承担的担保、提名和 SAF 等费用不应转嫁给求职者。"], sources: ["au-sbs", "au-register", "au-cost"] }]
+          sections: [
+            { title: "2027-07-01 生效 · 189 / 190 / 491 新打分表", bullets: ["主申请人 Proficient English 计 20 分，Superior English 计 40 分。21–29 岁计 40 分，30–33 岁计 32 分，获认可本科及以上（博士另计）通常计 20 分。适用 ANZSCO 技能等级 1 的合格经验满 24 个月可计 20 分。", "随行伴侣符合条件的认可本科及以上学历可计 5 分，若同时达 Proficient 或 Superior English，此档分别计 10 或 15 分。博士另有档位，伴侣学历计分无需职业技能评估。Professional Year 将取消加分。", "2027-04-02 起可更新 EOI 或提交含新制信息的 EOI。若已经按现行分表获邀，须在获邀后 60 天内且最晚于 2027-06-30 递交，才能按现行分表审理。", "2026-12-16 起先实施部分程序修改，包括授权按职业设定技能评估有效期及特定伴侣关系变化的评分处理。新分表适用于 2027-07-01 起递交的申请，482 与 186 继续按雇主路线的条件。"], sources: ["au-points-reform", "au-points-law", "au-skillselect"] },
+            { title: "技术签证的审理顺序", paragraphs: ["2026-09-19 起，482 依 MD 121，186、189、190、491 等依 MD 122。指定行业优先，482 Specialist 另有优先档。普通境外 Core Skills 申请的排位还受是否与家属合并递交影响，实际审理应查官网。"], sources: ["au-processing-priority", "au-482"] },
+            { title: "2026–27 年度收入门槛", table: { headers: ["类别", "最低合格年收入", "适用日期"], rows: [["482 Core / 186 · CSIT", "AUD 79,423", "2026-07-01 至 2027-06-30 新提名"], ["482 Specialist · SSIT", "AUD 146,576", "2026-07-01 至 2027-06-30 新提名"]] }, paragraphs: ["还须满足岗位市场工资 AMSR，不能只用门槛作为实际报价。法定 super、无法预先确定的奖金、股权及非现金福利不能直接当作门槛工资。"], sources: ["au-income", "au-income-law"] }, { title: "担保资格与费用", paragraphs: ["Standard Business Sponsor 通常有效五年。Accredited sponsor 是符合额外条件的 SBS。查询当前签证审理顺序时，使用 MD 121 / 122。", "2026 年法律已授权公布担保人信息；本次复核未找到可用于确认所有当前 SBS 的官方实时搜索入口。向 HR 确认法律实体、当前批准状态与职位 nomination。雇主依法承担的担保、提名和 SAF 等费用不应转嫁给求职者。"], sources: ["au-sbs", "au-register", "au-cost"] }]
         },
         jobs: { label: "求职准备", intro: "围绕真实职位搜索，比只收藏大厂名单更有用。",
           sections: [
@@ -119,14 +146,14 @@ window.SOUTHBOUND = {
         },
         english: { label: "英语要求", intro: "按签证与考试日期查分数。482 专用新表与通用英语等级的新表生效日期不同，不能用一个 PTE 总分笼统判断。",
           sections: [
-            { title: "英语等级与签证", table: { headers: ["用途", "IELTS", "PTE 听 / 读 / 写 / 说"], rows: [["482 Core / Specialist", "四项各至少 5", "33 / 36 / 29 / 24"], ["186 · Competent English", "四项各至少 6", "47 / 48 / 51 / 54"], ["打分 · Proficient · 英语 10 分", "四项各至少 7", "58 / 59 / 69 / 76"], ["打分 · Superior · 英语 20 分", "四项各至少 8", "69 / 70 / 85 / 88"]] }, paragraphs: ["482 表中分数适用 2025-09-13 起的考试；其他三行的 PTE 新表适用 2025-08-07 起的考试。较早成绩需按旧表及过渡条款核对，通常还有对应签证的三年时效窗口。英语豁免不能直接跨签证套用。"], sources: ["au-482english", "au-482english-law", "au-english", "au-proficient", "au-superior"] },
+            { title: "英语等级与签证", table: { headers: ["用途", "IELTS", "PTE 听 / 读 / 写 / 说"], rows: [["482 Core / Specialist", "四项各至少 5", "33 / 36 / 29 / 24"], ["186 · Competent English", "四项各至少 6", "47 / 48 / 51 / 54"], ["打分 · Proficient · 现行 10 分 / 2027-07-01 起 20 分", "四项各至少 7", "58 / 59 / 69 / 76"], ["打分 · Superior · 现行 20 分 / 2027-07-01 起 40 分", "四项各至少 8", "69 / 70 / 85 / 88"]] }, paragraphs: ["482 表中分数适用 2025-09-13 起的考试；其他三行的 PTE 新表适用 2025-08-07 起的考试。较早成绩需按旧表及过渡条款核对，通常还有对应签证的三年时效窗口。英语豁免不能直接跨签证套用。"], sources: ["au-482english", "au-482english-law", "au-english", "au-proficient", "au-superior", "au-points-law"] },
             { title: "考试与工作沟通", bullets: ["练习英语讲解系统设计、技术取舍、产品影响和跨团队合作。", "申请材料先确认考试类型、是否考点考试、成绩时效和适用分项要求。", "争取更高分可能有助于打分路线，但应先明确自己申请的签证类别。"], editorial: true }
           ]
         },
         family: { label: "伴侣与父母", intro: "澳洲的家庭成员定义、工作权利和父母签证与新西兰不同，需要按签证类别分别查看。",
           sections: [
             { title: "伴侣随行与后续加入", paragraphs: ["482 可包含符合家庭成员定义的伴侣及子女，也有后续加入程序。关系真实性、家庭成员资格、健康与品格等需提供证据；未婚关系应按适用的 de facto 规则核对，不是只有结婚证才可规划。", "186 的附申、获签后的出入境与家庭后续申请应查对应居民类别。"], sources: ["au-family", "au-186de"] },
-            { title: "父母需单独申请", paragraphs: ["父母并不随子女 482 或 186 自动获得澳洲永居。103 等父母类别有担保、家庭平衡测试及排队要求，其他类别的费用和条件差异很大。对父母的长期计划，应按家庭结构、实际等待和探亲安排单独评估。"], sources: ["au-parent"] }
+            { title: "父母需单独申请", paragraphs: ["父母并不随子女 482 或 186 自动获得澳洲永居。103 等父母类别有担保、家庭平衡测试及排队要求，其他类别的费用和条件差异很大。Home Affairs 目前对新申请的估算是 Contributory Parent 18 年、普通 Parent / Aged Parent 42 年。参考最新官方队列和类别条件安排。"], sources: ["au-parent", "au-parent-queue"] }
           ]
         },
         study: { label: "留学路径", intro: "学校录取、学生签证、毕业生签证和技术移民，是需要逐步满足的不同环节。",
@@ -173,7 +200,7 @@ window.SOUTHBOUND = {
     { country: "nz", group: "税务与工作", title: "Employment New Zealand", text: "合同、工资、假期、工作权益与移民劳动者保护。", url: "https://www.employment.govt.nz/", official: true },
     { country: "au", group: "税务与工作", title: "ATO · Tax file number", text: "通过澳洲税务局申请 TFN 并了解税务与 super；官方申请入口免费。", url: "https://www.ato.gov.au/individuals-and-families/tax-file-number", official: true },
     { country: "au", group: "税务与工作", title: "Fair Work Ombudsman", text: "工资、合同、假期及移民劳动者权益；有签证不影响基本劳动保护。", url: "https://www.fairwork.gov.au/", official: true },
-    { country: "nz", group: "医疗与安顿", title: "Health New Zealand", text: "先核对现行公共医疗资格，再选择 GP 与安排保险；页面列出的 2026-12-01 新规需按生效日期区别。", url: "https://www.health.govt.nz/regulation-legislation/eligibility-for-publicly-funded-health-services", official: true },
+    { country: "nz", group: "医疗与安顿", title: "新西兰卫生部 · 公共医疗", text: "2026-12-01 调整已生效。RV 和 PRV 持有人继续有资格，临时签证持有人按各自条件核对。", url: "https://www.health.govt.nz/regulation-legislation/eligibility-for-publicly-funded-health-services", official: true },
     { country: "nz", group: "医疗与安顿", title: "Auckland Transport", text: "公交、火车、渡轮、通勤线路与 AT HOP 信息。", url: "https://at.govt.nz/", official: true },
     { country: "au", group: "医疗与安顿", title: "Services Australia · Medicare", text: "核对自己的 Medicare 资格与注册材料，临时工签不要默认可用。", url: "https://www.servicesaustralia.gov.au/medicare", official: true },
     { country: "au", group: "医疗与安顿", title: "Service NSW", text: "悉尼等 NSW 地区的证件、驾照与公共服务入口。", url: "https://www.service.nsw.gov.au/", official: true },
@@ -199,15 +226,18 @@ window.SOUTHBOUND = {
   comparison: [
     { title: "雇主核验", nz: "INZ 每日更新的认证雇主查询；用法定名称或 NZBN。认证与岗位愿意招聘境外人才分别确认。", au: "确认 SBS / 其他担保批准及职位 nomination。历史名录不代替当前批准，也不代表岗位愿意担保。", sources: ["nz-accredited", "au-sbs"] },
     { title: "常见工作签证", nz: "AEWV：认证雇主 + 已批准的 Job Check + 符合条件的岗位和申请人。", au: "Skills in Demand 482：雇主担保 + 具体职位 nomination + 相应技能、收入及英语。", sources: ["nz-aewv", "au-482"] },
-    { title: "直接居民 / 永居", nz: "Green List Tier 1 符合条件时可从境外申请 Straight to Residence；软件工程等组雇员工资线为 NZD 70/小时。", au: "186 Direct Entry 可评估境外直接永居；通常需未满 45 岁、Competent English、正面技能评估及 3 年相关经验，雇主须愿意提名。", sources: ["nz-str", "nz-green", "au-186de"] },
+    { title: "直接居民 / 永居", nz: "Green List Tier 1 符合条件时可从境外申请 Straight to Residence；Software Engineer、Developer Programmer 雇员工资线为 NZD 72.80/小时。", au: "186 Direct Entry 可评估境外直接永居；通常需未满 45 岁、Competent English、正面技能评估及 3 年相关经验，雇主须愿意提名。", sources: ["nz-str", "nz-green", "au-186de"] },
     { title: "工作后转居民", nz: "SMC 根据现行路径满足技能和新西兰工作经验等要求；Tier 2 按 Work to Residence 核对。", au: "186 TRT 通常需在申请前 3 年中累计至少 2 年合格受担保工作，仍要满足提名与个人条件。", sources: ["nz-smc", "nz-wtr", "au-186trt"] },
     { title: "“PR”含义", nz: "技术 Resident Visa 已可在境内无限期居住；PRV 另审，常见为居民满两年并证明承诺。", au: "186 本身是永久签证；永久居留与获准旅行期限需区分，出入境旅行权利仍应查签证。", sources: ["nz-pr", "au-186de"] },
-    { title: "英语", nz: "技术居民主申请人常见 IELTS 总分 6.5 或 PTE Academic 总分 58。AEWV 软件岗位通常无统一考试要求。", au: "482 的 Sufficient English 与 186 的 Competent English 分开核对。PTE 要按考试日期查分项标准。", sources: ["nz-english", "au-482english", "au-english"] },
+    { title: "英语", nz: "技术居民主申请人常见 IELTS 总分 6.5 或 PTE Academic 总分 58。AEWV 软件岗位通常无统一考试要求。", au: "482 的 Sufficient English 与 186 的 Competent English 分开核对。PTE 要按考试日期查分项标准。", sources: ["nz-english", "nz-aewv-english", "au-482english", "au-english"] },
+    { title: "打分与后续政策", nz: "SMC 可用认可海外本科 4 分加 1.5 年合格本地工作 2 分。2027-03-08 的 Green List 调整涉及部分职业。", au: "189、190、491 自 2027-07-01 起按新表审理新申请。482 和 186 依各自雇主提名条件办理。", sources: ["nz-smc", "nz-green-2027", "au-points-reform"] },
     { title: "父母与落地", nz: "父母居民、退休投资和长期探亲分别申请；NZ Super 另审年龄与居住年限。", au: "父母签证单独评估，部分类别有家庭平衡测试和长队列；租赁和公共服务按州/领地核对。", sources: ["nz-parent", "nz-super", "au-parent"] }
   ],
   insights: [
-    { title: "新西兰 SMC 已更新", text: "六分制及两类新增路径已经落在现行规则中。学历分、工作经验和适用工资需要按新版本一起核对。", sources: ["nz-smc"], href: "#nz/routes" },
-    { title: "父母居民 EOI 选取已变更", text: "2026 年 10 月 5 日起采用约 90% 按提交日期、10% 抽签的混合方式。该类别与技术居民的 PRV 时间要求也不同。", sources: ["nz-parent"], href: "#nz/family" }
+    { title: "澳洲发布新版技术移民打分表", text: "12 月 15 日发布。189、190、491 的新分表将于 2027 年 7 月 1 日适用，英语和伴侣计分均有变化。", sources: ["au-points-reform", "au-points-law"], href: "#au/routes" },
+    { title: "新西兰软件岗位直居工资核对", text: "现行 Software Engineer 和 Developer Programmer 的最低工资是 NZD 72.80/小时，40 小时/周为 NZD 151,424。", sources: ["nz-green"], href: "#nz/routes" },
+    { title: "新西兰更新毕业工签与 SMC 审理顺序", text: "11 月 23 日扩大毕业工签资格并开放短期毕业工签。11 月 30 日起调整 SMC 审理优先级。", sources: ["nz-graduate-update", "nz-smc-priority"], href: "#nz/study" },
+    { title: "新西兰父母居民完成首轮混合选取", text: "11 月按队列选出 655 份 EOI、抽签选出 59 份。下轮预计在 2027 年 2 月。", sources: ["nz-parent-draw"], href: "#nz/family" }
   ],
   faq: [
     { q: "找到 IT offer 就能直接拿身份吗？", a: "先看国家、具体签证、雇主、职责、工资和个人资格。新西兰 Tier 1 与澳洲 186 Direct Entry 都有各自条件；普通工作邀请不自动等于居民或永居批准。", href: "#compare" },

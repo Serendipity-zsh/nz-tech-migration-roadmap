@@ -19,9 +19,11 @@
 
 ## 来源维护
 
-最后人工核验：2026-10-22。关键规则以 INZ、Home Affairs、联邦法规、NZQA、ACS 与相关政府机构为依据。资料不是实时政策 API，接受 offer 和递交前需回原文复核。每次更新应同时修改来源说明、适用日期和页面核验记录；未来政策与已生效规则分别标注。
+最近政策复核：2026-12-16。关键规则以 INZ、Home Affairs、联邦法规、NZQA、ACS 与相关政府机构为依据。每次更新同时修改来源说明、适用日期和页面核验记录，并区分已生效规则和未来变动。雇主雷达保留 2026-10-22 的证据核验日期。
 
-现行 NZ Green List 使用 `opsmanual/77204.htm` 入口。软件工程等组普通雇员 NZD 70/小时，年薪按合同工时折算。澳洲 2026–27 新提名的 CSIT 为 AUD 79,423，SSIT 为 AUD 146,576，另审市场工资与 earnings 构成。
+- 新西兰 [Green List 现行附录](https://opmanual.immigration.govt.nz/content/en/77204.html) 将 Software Engineer 和 Developer Programmer 列为 Tier 1，普通雇员最低 NZD 72.80/小时，按每周 40 小时折合 NZD 151,424/年。数据库管理员及系统管理员最低 NZD 70/小时。
+- 新西兰 SMC 的审理优先顺序在 11 月 30 日调整。11 月 23 日起扩大毕业工签资格并开放六个月短期毕业工签。父母居民首轮混合 EOI 选取已结束。2027 年 3 月 8 日起调整部分 Green List 职业。
+- 澳洲 2026–27 新提名 CSIT 为 AUD 79,423，SSIT 为 AUD 146,576，另审市场工资。189、190、491 的 [新打分表](https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470) 将于 2027 年 7 月 1 日适用，4 月 2 日起可更新新制 EOI 信息。
 
 政府名录查询、公司官方声明和历史名录不是同等级的担保证据。具体签约法律实体、认证状态及岗位支持需再次确认。
 

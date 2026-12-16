@@ -83,7 +83,7 @@
     }
     html += (t.sections || []).map(section).join("");
     if (t.calculator) {
-      html += '<section class="salary-calculator" aria-labelledby="calculator-title"><h2 id="calculator-title">把年薪换成时薪</h2><p>核对 Software Engineer / Developer Programmer 等组的 NZD 70/小时工资线。</p><form id="salary-form" novalidate><div class="calculator-fields"><label class="field" for="annual-salary">合同税前年薪（NZD）<input id="annual-salary" type="number" inputmode="decimal" min="0" max="10000000" step="100" value="145600" aria-describedby="salary-error"/></label><label class="field" for="weekly-hours">每周保证工时<input id="weekly-hours" type="number" inputmode="decimal" min="1" max="168" step="0.5" value="40" aria-describedby="salary-error"/></label></div><p class="error-text" id="salary-error" role="status"></p><output class="salary-output" id="salary-output" for="annual-salary weekly-hours" aria-live="polite"></output></form><p class="table-caption">年薪 ÷ 52 ÷ 每周工时；仅比较这一项工资条件。雇主、职责、合同与个人资格仍需分别核对。</p>' + sourceLinks(["nz-green"]) + '</section>';
+      html += '<section class="salary-calculator" aria-labelledby="calculator-title"><h2 id="calculator-title">把年薪换成时薪</h2><p>核对 Software Engineer / Developer Programmer 等组的 NZD ' + D.nzSoftwareHourly.toFixed(2) + '/小时工资线。</p><form id="salary-form" novalidate><div class="calculator-fields"><label class="field" for="annual-salary">合同税前年薪（NZD）<input id="annual-salary" type="number" inputmode="decimal" min="0" max="10000000" step="0.01" value="' + (D.nzSoftwareHourly * 52 * 40).toFixed(0) + '" aria-describedby="salary-error"/></label><label class="field" for="weekly-hours">每周保证工时<input id="weekly-hours" type="number" inputmode="decimal" min="1" max="168" step="0.5" value="40" aria-describedby="salary-error"/></label></div><p class="error-text" id="salary-error" role="status"></p><output class="salary-output" id="salary-output" for="annual-salary weekly-hours" aria-live="polite"></output></form><p class="table-caption">年薪 ÷ 52 ÷ 每周工时；仅比较这一项工资条件。雇主、职责、合同与个人资格仍需分别核对。</p>' + sourceLinks(["nz-green"]) + '</section>';
     }
     if (tab === "jobs") html += '<a class="button" href="#employers/' + country + '">查看' + c.name + '雇主 ' + icon("arrow") + '</a>';
     if (tab === "arrival") html += '<a class="button" href="#resources/' + country + '">打开' + c.name + '生活导航 ' + icon("arrow") + '</a>';
@@ -112,7 +112,7 @@
       }
       error.textContent = "";
       const hourly = salary / 52 / hours;
-      const required = 70 * 52 * hours;
+      const required = Math.round(D.nzSoftwareHourly * 52 * hours * 100) / 100;
       output.innerHTML = 'NZD ' + number(hourly) + ' / 小时<small>' + (salary >= required ? "达到这组职业的工资参考线。" : '距这组工资参考线还差约 NZD ' + number(required - salary) + ' / 年。') + '</small>';
     }
     let timer;
@@ -127,7 +127,7 @@
 
   function employerCard(c) {
     const saved = favorites.has(c.id);
-    return '<article class="company-card"><div class="company-head"><span class="company-monogram" aria-hidden="true">' + escape(c.name[0]) + '</span><div><h2>' + escape(c.name) + '</h2><p>' + escape(countryName(c.country) + " · " + c.cities) + '</p></div><button class="icon-button save-button" data-save-company="' + c.id + '" aria-label="' + escape((saved ? "取消收藏 " : "收藏 ") + c.name) + '" aria-pressed="' + saved + '">' + icon("save") + '</button></div><p>' + escape(c.focus) + '</p><div class="tag-list">' + c.tags.map(tag => '<span class="tag">' + escape(tag) + '</span>').join("") + '</div><span class="evidence-badge">' + icon(c.status === "historical" ? "info" : "check") + escape(c.badge) + '</span><p class="company-evidence">' + escape(c.evidence) + ' <a href="' + escape(c.evidenceUrl) + '" target="_blank" rel="noopener noreferrer">查看证据 ↗</a></p><p class="company-entity">' + escape(c.entity) + (c.nzbn ? '<br>NZBN ' + c.nzbn + '<br>查询记录到期日 ' + c.validUntil : "") + '</p>' + sourceLinks(c.sources) + '<div class="company-footer">' + external(c.careers, "打开招聘页") + '<small>核验 ' + D.reviewed + '</small></div></article>';
+    return '<article class="company-card"><div class="company-head"><span class="company-monogram" aria-hidden="true">' + escape(c.name[0]) + '</span><div><h2>' + escape(c.name) + '</h2><p>' + escape(countryName(c.country) + " · " + c.cities) + '</p></div><button class="icon-button save-button" data-save-company="' + c.id + '" aria-label="' + escape((saved ? "取消收藏 " : "收藏 ") + c.name) + '" aria-pressed="' + saved + '">' + icon("save") + '</button></div><p>' + escape(c.focus) + '</p><div class="tag-list">' + c.tags.map(tag => '<span class="tag">' + escape(tag) + '</span>').join("") + '</div><span class="evidence-badge">' + icon(c.status === "historical" ? "info" : "check") + escape(c.badge) + '</span><p class="company-evidence">' + escape(c.evidence) + ' <a href="' + escape(c.evidenceUrl) + '" target="_blank" rel="noopener noreferrer">查看证据 ↗</a></p><p class="company-entity">' + escape(c.entity) + (c.nzbn ? '<br>NZBN ' + c.nzbn + '<br>查询记录到期日 ' + c.validUntil : "") + '</p>' + sourceLinks(c.sources) + '<div class="company-footer">' + external(c.careers, "打开招聘页") + '<small>核验 ' + D.employerReviewed + '</small></div></article>';
   }
 
   function renderEmployers(deepCountry) {
@@ -251,8 +251,8 @@
 
   function renderSources() {
     $("#sources").innerHTML = heading("每条路线，都有来处。", "政策以澳新政府与相关官方机构原文为依据。下面保留来源、用途和复核日期，便于你在关键决定前自己确认。", "资料库 / 来源与更新") +
-      '<div class="source-method"><article><h2>政策与公司证据分开</h2><p>签证条件引用 INZ、Home Affairs、联邦法规及 NZQA / ACS 等原文。公司招聘与搬迁承诺使用一手页面；政府历史名录明确标记日期。当前网页内容核验于 ' + D.reviewed + '，不进行实时资格认证。</p></article><article><h2>你的资料留在你的浏览器</h2><p>本站不要求姓名、雇主、学校、收入或家庭身份。清单与公司收藏通过本地存储保存；没有账户和第三方统计脚本。静态托管及外部链接仍适用各自的访问日志与隐私规则。</p></article></div>' +
-      '<section class="content-section"><h2>本次更新 · 2026.10.22</h2><div class="prose"><ul><li>重核 SMC 现行三类路径与海外学历计分。</li><li>补充 Parent Resident EOI 新机制及该类别十年 PRV 条件。</li><li>补充澳洲 2026–27 收入门槛及两种生效日期的 PTE 分项表。</li><li>核验新西兰五家雇主认证法人与 NZBN；将澳洲当前岗位、搬迁支持和历史资质分开呈现。</li></ul></div></section>' +
+      '<div class="source-method"><article><h2>政策与公司证据分开</h2><p>签证条件引用 INZ、Home Affairs、联邦法规及 NZQA / ACS 等原文。公司招聘与搬迁承诺使用一手页面；政府历史名录明确标记日期。政策复核于 ' + D.reviewed + '。雇主证据快照核验于 ' + D.employerReviewed + '。</p></article><article><h2>你的资料留在你的浏览器</h2><p>本站不要求姓名、雇主、学校、收入或家庭身份。清单与公司收藏通过本地存储保存；没有账户和第三方统计脚本。静态托管及外部链接仍适用各自的访问日志与隐私规则。</p></article></div>' +
+      '<section class="content-section"><h2>本次更新 · ' + D.reviewed + '</h2><div class="prose"><ul>' + D.insights.map(item => '<li><a href="' + item.href + '">' + escape(item.title) + '</a>。' + escape(item.text) + '</li>').join("") + '</ul></div></section>' +
       '<div class="filter-bar"><label class="field resource-country-field" for="source-country">按国家查看<select id="source-country">' + countryOptions(sourceCountry) + '</select></label></div><p class="results-meta" id="source-count"></p><div class="source-list" id="source-results"></div><section class="content-section faq-section"><h2>几个常见问题</h2><div class="faq-list">' + D.faq.map(item => '<details><summary>' + escape(item.q) + '</summary><p>' + escape(item.a) + '</p><a class="text-link" href="' + item.href + '">查看相关内容 ' + icon("arrow") + '</a></details>').join("") + '</div></section>';
     $("#source-country").addEventListener("change", e => { sourceCountry = e.target.value; updateSources(); });
     updateSources();
@@ -261,7 +261,7 @@
   function updateSources() {
     const sources = allSources().filter(s => sourceCountry === "all" || s.country === sourceCountry);
     $("#source-count").textContent = sources.length + " 条来源记录 · 复核 " + D.reviewed;
-    $("#source-results").innerHTML = sources.map(s => '<article class="source-entry"><span class="source-type">' + (s.kind === "official" ? "官方政策 / 服务" : s.kind === "historical" ? "历史政府记录" : "公司一手资料 / 认证核验") + ' · ' + countryName(s.country) + '</span><h2>' + escape(s.title) + '</h2><p>' + escape(s.note) + '</p><small>' + escape(s.owner) + ' · ' + D.reviewed + '</small>' + external(s.url, "查看原文") + '</article>').join("");
+    $("#source-results").innerHTML = sources.map(s => '<article class="source-entry"><span class="source-type">' + (s.kind === "official" ? "官方政策 / 服务" : s.kind === "historical" ? "历史政府记录" : "公司一手资料 / 认证核验") + ' · ' + countryName(s.country) + '</span><h2>' + escape(s.title) + '</h2><p>' + escape(s.note) + '</p><small>' + escape(s.owner) + ' · ' + (s.kind === "official" ? D.reviewed : D.employerReviewed) + '</small>' + external(s.url, "查看原文") + '</article>').join("");
   }
 
   function closeMenu() {
